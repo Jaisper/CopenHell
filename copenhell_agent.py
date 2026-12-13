@@ -263,7 +263,7 @@ def send_email(new_artists: list[str], spotify_data: dict, descriptions: dict):
         server.starttls()
         server.login(CONFIG["smtp_user"], CONFIG["smtp_password"])
         server.sendmail(CONFIG["smtp_user"], CONFIG["recipient_email"], msg.as_string())
-    print(f"[{now()}] Mail sendt til {CONFIG['recipient_email']}.")
+    print(f"[{now()}] Mail sendt.")
 
 # ─── MAIN ─────────────────────────────────────────────────────────────────────
 
